@@ -1,0 +1,92 @@
+:root {
+    --maincolor: #54e0ff;
+    --darkmain: #368fa3;
+    --box: #f1f5fe;
+    --darkbox: #aaaaaa;
+    --lines: rgba(255, 255, 255, 0.25);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: var(--maincolor);
+    font-family: sans-serif;
+    background-color: #d6effd;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 54px;
+    text-transform: uppercase;
+}
+
+.container {
+    padding: 40px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-shadow: 0px 1px var(--darkmain), 0px 2px var(--darkmain);
+}
+
+#gameBoard {
+    width: 450px;
+    height: 450px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    border-radius: 5%;
+}
+
+.center {
+    text-align: center;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--box);
+    text-shadow: 0px 1px var(--darkbox), 0px 2px var(--darkbox), 0px 3px var(--darkbox), 0px 4px var(--darkbox), 0px 5px var(--darkbox);
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: var(--maincolor);
+    color: white;
+    border-color: var(--maincolor);
+    font-size: 18px;
+    transition: 200ms transform;
+}
+
+button:hover {
+    cursor: pointer;
+    transform: translateY(-2px);
+}
+
+input[type=number] {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    background-color: var(--maincolor);
+    color: white;
+    border-radius: 50px;
+    width: 100px;
+    padding: -10px;
+    text-align: center;
+}
+
+.inline {
+    display:inline-block;
+}

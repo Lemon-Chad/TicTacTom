@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, inital-scale=1.0'>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <title>TIC TAC TΩE</title>
+    <link rel='stylesheet' href='app.css'>
+    <link rel='stylesheet' href='switch.css'>
+</head>
+<body>
+    <div class='container'>
+        <h1 id='playText'>TIC TAC TΩE</h1>
+        <form action="./app.html" method="get">
+            <div class='center'>
+                <h3>BΩARD SIZE<br></h3>
+                <label for="size">3x3</label>
+                <input id="size" type="range" name="size" min="3" max="10" step="1" value="3">
+                <label for="size">25x25</label>
+                <h3>PLAYERS<br></h3>
+                <input id="players" type="number" name="players" min="2" max="26" step="1" value="2">
+                <h3>MARKS NEEDED IN A RΩW TΩ WIN</h3>
+                <input id="winrange" type="number" name="winrange" min="3" max="10" step="1" value="3">
+                <h3>AI ΩVERLΩRD</h3>
+                <label class="switch">
+                    <input id="ai" name="ai" type="checkbox" value="on">
+                    <span class="slider"></span>
+                </label>
+                <h3>ANIMATIΩNS</h3>
+                <label class="switch">
+                    <input id="animated" name="animated" type="checkbox" value="yes", checked="true">
+                    <span class="slider"></span>
+                </label>
+                <br><br><br><br><br><br><button type="submit">PLAY</button>
+            </div>
+        </form>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/3.1.3/socket.io.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

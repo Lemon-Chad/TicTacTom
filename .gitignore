@@ -1,0 +1,6 @@
+.replit
+.replit.backup
+.config
+.local
+replit.nix
+node_modules
